@@ -18,7 +18,7 @@ import {
   IconAlertCircle, IconTool, IconRefresh, IconCheck,
   IconPlus, IconPencil, IconTrash, IconBed, IconUsers,
   IconCalendar, IconCurrencyEuro, IconClock, IconDoorEnter, IconDoorExit,
-  IconFilter,
+  IconFilter, IconChevronRight, IconClipboardCheck,
 } from '@tabler/icons-react';
 
 const APPGROUP_ID = '6a0589c6d7c0b9b00a2a792f';
@@ -154,6 +154,23 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6 pb-8">
+      {/* Workflow-Navigation */}
+      <div className="grid grid-cols-1 gap-3">
+        <a
+          href="#/intents/neue-buchung"
+          className="bg-card border border-border rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4 overflow-hidden border-l-4 border-l-primary"
+        >
+          <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+            <IconClipboardCheck size={20} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="text-sm font-semibold text-foreground truncate">Neue Buchung anlegen</p>
+            <p className="text-xs text-muted-foreground truncate">Gast auswählen → Zimmer wählen → Details eingeben → Buchung bestätigen</p>
+          </div>
+          <IconChevronRight size={18} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* KPI-Karten */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <StatCard
