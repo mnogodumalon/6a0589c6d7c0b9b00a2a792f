@@ -1,0 +1,5 @@
+- Zimmerverwaltung (zimmerverwaltung): zimmernummer[string/text], zimmertyp[lookup/select], preis_pro_nacht[number], kapazitaet[number], ausstattung[multiplelookup/checkbox], etage[number], verfuegbarkeit[lookup/radio], bemerkungen_zimmer[string/textarea]
+- Gästeverwaltung (gaesteverwaltung): vorname[string/text], nachname[string/text], geburtsdatum[date/date], nationalitaet[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], postleitzahl[string/text], stadt[string/text], land[string/text], ausweisart[lookup/select], ausweisnummer[string/text], bemerkungen_gast[string/textarea]
+- Buchungsverwaltung (buchungsverwaltung): buchungsnummer[string/text], gast[applookup/select], zimmer[applookup/select], anzahl_personen[number], checkin_datum[date/datetimeminute], checkout_datum[date/datetimeminute], anzahl_naechte[number], buchungsstatus[lookup/select], zahlungsstatus[lookup/select], zahlungsart[lookup/select], gesamtpreis[number], sonderwuensche[string/textarea], fruehstueck[bool], transfer[bool]
+  → gast links to app_id 6a0589ac200a86b83a78a86a
+  → zimmer links to app_id 6a0589a63ba1841b73bde1a3

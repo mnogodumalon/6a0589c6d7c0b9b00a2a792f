@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "zimmerverwaltung",
+      "app_id": "6a0589a63ba1841b73bde1a3",
+      "path": "/rest/apps/6a0589a63ba1841b73bde1a3/records",
+      "allowed_fields": [
+        "zimmernummer",
+        "zimmertyp",
+        "preis_pro_nacht",
+        "kapazitaet",
+        "ausstattung",
+        "etage",
+        "verfuegbarkeit",
+        "bemerkungen_zimmer"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Zimmerverwaltung — Formular"
+    },
+    {
+      "entity": "gaesteverwaltung",
+      "app_id": "6a0589ac200a86b83a78a86a",
+      "path": "/rest/apps/6a0589ac200a86b83a78a86a/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "geburtsdatum",
+        "nationalitaet",
+        "email",
+        "telefon",
+        "strasse",
+        "hausnummer",
+        "postleitzahl",
+        "stadt",
+        "land",
+        "ausweisart",
+        "ausweisnummer",
+        "bemerkungen_gast"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Gästeverwaltung — Formular"
+    },
+    {
+      "entity": "buchungsverwaltung",
+      "app_id": "6a0589ad434ecc59cda539ab",
+      "path": "/rest/apps/6a0589ad434ecc59cda539ab/records",
+      "allowed_fields": [
+        "buchungsnummer",
+        "anzahl_personen",
+        "checkin_datum",
+        "checkout_datum",
+        "anzahl_naechte",
+        "buchungsstatus",
+        "zahlungsstatus",
+        "zahlungsart",
+        "gesamtpreis",
+        "sonderwuensche",
+        "fruehstueck",
+        "transfer"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Buchungsverwaltung — Formular"
+    }
+  ]
+}
